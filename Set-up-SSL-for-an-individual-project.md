@@ -1,4 +1,4 @@
-Assuming you're running the standard TS dev environment, this will get you set up with an ssl certificate for a single project. Replace PROJECTNAME with the name of your project - the site will be at https://PROJECTNAME.dev
+Assuming you're running the [standard TS dev environment](https://github.com/thinkshout/ts_recipes/tree/master/brew-lamp-dev-envt), this will get you set up with an ssl certificate for a single project. Replace PROJECTNAME with the name of your project - the site will be at https://PROJECTNAME.dev
 
 ```
 (export USERHOME=$(dscl . -read /Users/`whoami` NFSHomeDirectory | awk -F"\: " '{print $2}') ; cat > ~/Sites/ssl/PROJECTNAME-ssl-shared-cert.inc <<EOF
