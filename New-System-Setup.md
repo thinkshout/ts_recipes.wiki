@@ -8,7 +8,8 @@ Install the following:
  - [phpStorm](https://www.jetbrains.com/phpstorm/) (get license from Lev)
  - [1Password](https://thinkshout.1password.com/teamjoin/email)
  - [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) (optional)
- - [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) this needs Command line tools, here's how to [verify they were installed](http://stackoverflow.com/questions/29483364/how-do-you-install-xcode-and-the-command-line-tools-on-yosemite). 
+ - [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
+ - Xcode command line tools: `xcode-select --install`
 
 ### Run the Install Script
 Download the [script](https://raw.githubusercontent.com/thinkshout/ts_recipes/master/environment_setup.sh) to your user folder and run it: `./environment_setup.sh`. It will install the following:
