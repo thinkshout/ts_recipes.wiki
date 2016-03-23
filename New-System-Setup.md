@@ -38,3 +38,4 @@ Other really helpful things:
  - Oh My ZSH: `https://github.com/robbyrussell/oh-my-zsh/`
  - Hub, the github wrapper: `brew install hub` [Aliasing instructions](https://github.com/github/hub#aliasing)
  - Terminus, the [Pantheon CLI](https://github.com/pantheon-systems/terminus)
+ - [f.lux](https://justgetflux.com/)
