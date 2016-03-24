@@ -11,3 +11,5 @@
 [Set up SSL for an individual project](https://github.com/thinkshout/ts_recipes/wiki/Set-up-SSL-for-an-individual-project)
 
 [Upgrade PHP 5.5 to PHP 5.6](https://github.com/thinkshout/ts_recipes/wiki/Upgrade-PHP-5.5-to-PHP-5.6)
+
+More knowledge at [ts_build](https://github.com/thinkshout/ts_build/wiki/) and [WikiSpaces](https://thinkshout.wikispaces.com).
