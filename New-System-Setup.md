@@ -39,7 +39,7 @@ Other really helpful things:
  - Oh My ZSH: `https://github.com/robbyrussell/oh-my-zsh/`
  - Hub, the github wrapper: `brew install hub` [Aliasing instructions](https://github.com/github/hub#aliasing)
  - Terminus, the [Pantheon CLI](https://github.com/pantheon-systems/terminus)
- - [ngrok](https://ngrok.com/download)
+ - [ngrok](https://ngrok.com/download), command-line utility to open your local environment
  - [f.lux](https://justgetflux.com/), an app that adjusts the screen brightness/color
  - [Keynote](https://itunes.apple.com/us/app/keynote/id409183694?mt=12)
 
