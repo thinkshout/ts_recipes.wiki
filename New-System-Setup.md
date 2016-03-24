@@ -28,12 +28,6 @@ Download the [script](https://raw.githubusercontent.com/thinkshout/ts_recipes/ma
  - Ruby 2.2 using Rbenv
  - Bundler
 
-**Addition things to install that will allow you to do frontend work:**
- - NPM: `brew install npm;npm install -g npm@latest;`
- - Grunt may be needed on a per-project basis: `npm install -g grunt-cli` or `npm install grunt@0.4.0` (for example)
- - RVM: `curl -L https://get.rvm.io | bash -s stable --auto-dotfiles --autolibs=enable --rails` 
- - Compass: `rvm @global do gem install compass`
-
 ### Other helpful things:
  - Zsh, the Z shell: `brew install zsh`, then...
  - Oh My ZSH: `https://github.com/robbyrussell/oh-my-zsh/`
