@@ -27,6 +27,9 @@ Download the [script](https://raw.githubusercontent.com/thinkshout/ts_recipes/ma
  - Drupal Code Sniffer
  - Ruby 2.2 using Rbenv
  - Bundler
+ - NPM
+ - Grunt
+ - Compass
 
 ### Other helpful things:
  - Zsh, the Z shell: `brew install zsh`, then...
