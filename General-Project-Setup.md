@@ -6,6 +6,8 @@ After running through the [environment](https://github.com/thinkshout/ts_recipes
 
 A `~/Sites/` directory should already be in place. When a project is installed, it gets built here. For Drupal sites, the `~/Sites/PROJECTNAME/profiles/PROJECTNAME/` directory will be the location you use to push code.
 
+Jekyll sites are an exception to the above; they are installed directly in `~/Sites/PROJECTNAME`
+
 Individual projects should be installed according to their wiki docs. 
 
 ### Github Setup
