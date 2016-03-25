@@ -1,13 +1,6 @@
 ### Setting up a new system
 
 Install the following: 
- - [Chrome](https://www.google.com/chrome/)
- - [Slack](https://itunes.apple.com/us/app/slack/id803453959?mt=12)
- - [iTerm2](https://www.iterm2.com/)
- - [Sequel Pro](http://www.sequelpro.com/)
- - [phpStorm](https://www.jetbrains.com/phpstorm/) (get license from Lev)
- - [1Password](https://thinkshout.1password.com/teamjoin/email)
- - [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) (optional)
  - [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
  - Xcode command line tools: `xcode-select --install`
 
@@ -29,14 +22,24 @@ Download the [script](https://raw.githubusercontent.com/thinkshout/ts_recipes/ma
  - Bundler
  - NPM
  - Grunt
+ - Gulp
  - Compass
+ - Cask (Application installer)
+ - Chrome
+ - Firefox
+ - Slack
+ - iTerm2
+ - Sequel Pro
+ - PhpStorm
+ - 1Password
+ - Zsh
+ - Oh My ZSH
+ - Hub
+ - Terminus
+ - ngrok
+ - Adobe Creative Cloud
 
 ### Other helpful things:
- - Zsh, the Z shell: `brew install zsh`, then...
- - Oh My ZSH: `https://github.com/robbyrussell/oh-my-zsh/`
- - Hub, the github wrapper: `brew install hub` [Aliasing instructions](https://github.com/github/hub#aliasing)
- - Terminus, the [Pantheon CLI](https://github.com/pantheon-systems/terminus)
- - [ngrok](https://ngrok.com/download), command-line utility to open your local environment
  - [f.lux](https://justgetflux.com/), an app that adjusts the screen brightness/color
  - [Keynote](https://itunes.apple.com/us/app/keynote/id409183694?mt=12)
 
