@@ -16,7 +16,7 @@ Enter your name and email, and add an rss key:
  - `git config --global user.name "GITHUB-USERNAME"`
  - `git config --global user.email "GITHUB-EMAIL"`
  - `ssh-keygen -t rsa -b 4096 -C "GITHUB-EMAIL"` (follow instructions - defaults are fine)
- - `cat ~/.ssh/id_rsa.pub` Copy this
+ - `cat ~/.ssh/id_rsa.pub | pbcopy` (this puts the key in your copy buffer)
  - Go to Github and [add your ssh key](https://github.com/settings/ssh)
 When you clone your first project, you will be prompted for the password you used when you generated your ssh key. Save it in your keychain! 
 
