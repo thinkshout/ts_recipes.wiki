@@ -11,9 +11,10 @@ Jekyll sites are an exception to the above; they are installed directly in `~/Si
 Individual projects should be installed according to their wiki docs. 
 
 There are persistent Drupal setup errors related to file permissions and .htaccess configs.  
-Permission errors can be fixed with: `chmod -R 777 ~/Sites/PROJECTNAME/sites/default/files`
+Permission errors can be fixed with:  
+`chmod -R 777 ~/Sites/PROJECTNAME/sites/default/files`
 
-If you have no CSS and cannot access pages other than the homepage, run  
+If you have no CSS and cannot access pages other than the homepage, run:  
 `sed -i '' 's/# RewriteBase \/$/RewriteBase \//g' ./.htaccess`  
 in the `~/Sites/PROJECTNAME` directory. 
 
