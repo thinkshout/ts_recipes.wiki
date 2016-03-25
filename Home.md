@@ -2,7 +2,7 @@
 
 [New System Setup](https://github.com/thinkshout/ts_recipes/wiki/New-System-Setup)
 
-[General Project Installation Guidelines](https://github.com/thinkshout/ts_recipes/wiki/General-Project-Installation-Guidelines)
+[General Project Setup](https://github.com/thinkshout/ts_recipes/wiki/General-Project-Setup)
 
 [Project Folders](https://github.com/thinkshout/ts_recipes/wiki/Project-Folders)
 
