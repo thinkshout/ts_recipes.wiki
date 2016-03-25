@@ -2,9 +2,9 @@
 
 After running through the [environment](https://github.com/thinkshout/ts_recipes/wiki/New-System-Setup) setup, create a 'projects' directory: `mkdir ~/projects`
 
-'projects' will hold the downloaded source code for each git repo without being fully built out (core files, contrib code, etc.) This is also generally the location one uses to push code to Pantheon. 
+'projects' will hold the downloaded source code for each git repo without being fully built out (core files, contrib code, etc.) This is also generally the location one uses to push code _to Pantheon_. 
 
-A `~/Sites/` directory should already be in place. When a project is installed, it gets built here. For Drupal sites, the `~/Sites/PROJECTNAME/profiles/PROJECTNAME/` directory will be the location you use to push code.
+A `~/Sites/` directory should already be in place. When a project is installed, it gets built here. For Drupal sites, the `~/Sites/PROJECTNAME/profiles/PROJECTNAME/` directory will be the location you use to push code _to GitHub_.
 
 Jekyll sites are an exception to the above; they are installed directly in `~/Sites/PROJECTNAME`
 
