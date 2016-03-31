@@ -29,3 +29,7 @@ Enter your name and email, and add an rss key:
 When you clone your first project, you will be prompted for the password you used when you generated your ssh key. Save it in your keychain! 
 
 While you are at it, turn on 2-factor auth for GitHub. 
+
+### Pantheon Setup
+
+Password-free access to Pantheon: https://pantheon.io/docs/generate-ssh-key/
