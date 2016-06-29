@@ -4,7 +4,7 @@
 
 [General Project Setup](https://github.com/thinkshout/ts_recipes/wiki/General-Project-Setup)
 
-[Project Folders](https://github.com/thinkshout/ts_recipes/wiki/Project-Folders)
+[Project Folders](https://drive.google.com/a/thinkshout.com/folderview?id=0BzIMNieJ7CBLMkR5bzRZWXNBUVE&usp=drive_web&pli=1)
 
 [After upgrading from OSX 10.10 Yosemite to OSX 10.11 El Capitan](https://github.com/thinkshout/ts_recipes/wiki/After-upgrading-from-OSX-10.10-Yosemite-to-OSX-10.11-El-Capitan)
 
