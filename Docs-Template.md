@@ -62,6 +62,8 @@ Log in: drush uli
 Disable cache and JS/CSS file aggregation   
 at http://PROJECTNAME.dev/admin/config/development/performance
 
+## Testing
+Information on platform-based testing and local goes here. See https://github.com/thinkshout/ncyl/wiki#testing for a good example. 
 
 ## Front-end Setup  
 Theme directory is at:  
