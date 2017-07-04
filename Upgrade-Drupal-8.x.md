@@ -28,15 +28,18 @@ This is an intermittent [composer bug](https://github.com/composer/composer/issu
 ### Common Errors (robo)
 
 > PHP Fatal error: (something was not found)
+
 Happens when a library/dep/module is no longer available. For example, if you remove a module from `composer.json` without uninstalling it first from a working site, the config files will still be in place and `config/core.extension.yml` will still look for it. (It will also be lingering in the db causing errors after you import the live db). 
 
 > PHP Fatal error: Function previously declared
+
 A patch needs to be [re-rolled](https://www.drupal.org/node/2752603#comment-12150997).
 
 
 ### Common Errors (post-install)
 
 > Display Suite horribly broken
+
 Display Suite does not like file-based configuration. To upgrade DS, have the site built pre-upgrade and:
 
 1. Disable file-based config in `web/sites/default/settings.php`. Search for `$settings['bootstrap_config_storage']`. 
