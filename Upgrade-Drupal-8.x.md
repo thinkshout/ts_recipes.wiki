@@ -20,9 +20,11 @@ Follow the steps below to update your core files.
 ### Common Errors (composer)
 
 > Your requirements could not be resolved to an installable set of packages.
+
 A locked/specific version of a module being incompatible with core or an updated module. Usually resolvable by upgrading to a more recent version. In the case of devel modules, they may often be removed. 
 
 > [InvalidArgumentException] Package is not installed: 
+
 This is an intermittent [composer bug](https://github.com/composer/composer/issues/904) that fixes itself simply by re-running `composer update`. 
 
 ### Common Errors (robo)
