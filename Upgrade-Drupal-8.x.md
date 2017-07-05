@@ -13,7 +13,7 @@ Follow the steps below to update your core files.
 1. Run `robo install` to ensure the site installs correctly.
 1. Update `composer.json` to reflect the updated versions. 
 1. Run `drush updb`, `drush entity-updates`, and `drush cr`. 
-1. Review any patch that threw `Could not apply patch! Skipping.` messages. **IF** it has been integrated into the project, you can remove it. This message is frequently misleading, so be sure to check! (the patch may have been previously applied if you have an existing version of the site or re-run `composer update` for example).
+1. Review any patch that threw `Could not apply patch! Skipping.` messages. **IF** it has been integrated into the project, you can remove it **(Q: How can you tell?)**. This message is frequently misleading, so be sure to check! (the patch may have been previously applied if you have an existing version of the site or re-run `composer update` for example).
 1. Run `git diff` to determine if any of the **scaffolding files(?)** have changed. Review the files for any changes and restore any customizations to `.htaccess` or `robots.txt`.
 1. Commit everything all together in a single commit, so `web` will remain in sync with the `core` when checking out branches or running `git bisect`.
 
