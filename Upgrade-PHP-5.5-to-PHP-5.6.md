@@ -9,7 +9,7 @@ brew install php56 --with-homebrew-apxs --without-fpm
 brew install php56-xdebug
 
 # comment out the line for php 5.5 in:
-/usr/local/etc/apache2/2.2/httpd.conf
+/usr/local/etc/apache2/2.4/httpd.conf
 
 # Some initial php.ini settings:
 sed -i '-default' "s|^;\(date\.timezone[[:space:]]*=\).*|\1 \"$(sudo systemsetup -gettimezone|awk -F": " '{print $2}')\"|; s|^\(memory_limit[[:space:]]*=\).*|\1 256M|; s|^\(post_max_size[[:space:]]*=\).*|\1 200M|; s|^\(upload_max_filesize[[:space:]]*=\).*|\1 100M|; s|^\(default_socket_timeout[[:space:]]*=\).*|\1 600|; s|^\(max_execution_time[[:space:]]*=\).*|\1 300|; s|^\(max_input_time[[:space:]]*=\).*|\1 600|;" $(brew --prefix)/etc/php/5.6/php.ini
