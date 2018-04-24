@@ -1,0 +1,3 @@
+This assumes you already have your search server and index created. The drupal.org module page for search_api_attachments has no documentation, but the readme.txt file at the root of the module provides a good example. 
+
+* Here it is in a nutshell. Once you've enabled the search_api_atachments module, go to admin/config/search/search_api_attachments and configure the Tika extractor. [Pantheon has a doc for that](https://pantheon.io/docs/external-libraries/#apache-tika).
