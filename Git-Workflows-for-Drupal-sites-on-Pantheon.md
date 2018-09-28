@@ -1,4 +1,24 @@
-# Feature Development Workflow
+# Environments
+
+An "environment" is a GitHub branch that is deployed to a corresponding Pantheon site. All code originates from one of two environments.
+
+## `develop`
+
+The Pantheon `develop` site contains code that has been deployed from the GitHub `develop` branch.
+
+**`develop` is the staging environment for your next feature release.** Any code that is not intended to be deployed in the _next feature release_ should live in a separate environment based on `develop`.
+
+## `master`
+
+The Pantheon `dev/test/live` sites contain code that has been deployed from the GitHub `master` branch.
+
+**`master` is the pipeline for code that is going live today.** Any code that is not intended to be deployed live _today_ should live in a separate environment based on `master`.
+
+
+# Workflows
+
+
+## Feature Development Workflow
 
 ```sh
 git checkout develop
@@ -18,7 +38,8 @@ Open a GitHub pull request.
 
 After it's reviewed, merge the pull request into `develop`.
 
-# Feature Release Workflow
+
+## Feature Release Workflow
 
 ```sh
 git checkout master
@@ -45,7 +66,8 @@ Push up to Pantheon `live`, and do the real deploy.
 
 "Unfreeze" live config - config can be freely changed again.
 
-# Hotfix Development Workflow
+
+## Hotfix Development Workflow
 
 ```sh
 git checkout master
@@ -63,7 +85,8 @@ Optionally deploy to Pantheon to new multidev named `my-hotfix`, cloned from Pan
 
 Open a GitHub pull request.
 
-# Hotfix Release Workflow
+
+## Hotfix Release Workflow
 
 ```sh
 git checkout master
@@ -82,7 +105,8 @@ git merge origin/master
 git push 
 ```
 
-# Update Live Config Workflow
+
+## Update Live Config Workflow
 
 ```sh
 git checkout master
