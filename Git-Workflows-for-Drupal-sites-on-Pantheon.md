@@ -18,7 +18,9 @@ The Pantheon `dev/test/live` sites contain code that has been deployed from the 
 # Workflows
 
 
-## Feature Development Workflow
+## Feature Development
+
+Write code for a future release. Push it to a new multidev for review, or integrate it into the `develop` environment.
 
 ```sh
 git checkout develop
@@ -26,29 +28,31 @@ git pull
 git checkout -b my-feature
 ```
 
-Commit work.
+* Write code, and make commits.
 
 ```sh
 git push -u origin my-feature
 ```
 
-Optionally deploy to Pantheon to new multidev named `my-feature`, cloned from Pantheon `develop`.
+* (Optional) Deploy to Pantheon to new multidev named `my-feature`, cloned from Pantheon `develop`.
 
-Open a GitHub pull request.
+* Open a GitHub pull request.
 
-After it's reviewed, merge the pull request into `develop`.
+* When the code is ready, merge into `develop` and deploy to Pantheon `develop`.
 
 
-## Feature Release Workflow
+## Feature Release
+
+Deploy a group of code changes live.
 
 ```sh
 git checkout master
 git pull 
 ```
 
-"Freeze" live config - no more config changes until after this release is live!
+* "Freeze" live config - no more config changes until after this release is live!
 
-Do [Update Live Config Workflow](#update-live-config-workflow), then come back here.
+* Do [Update Live Config Workflow](#update-live-config), then come back here.
 
 ```sh
 git checkout master
@@ -56,18 +60,20 @@ git merge origin/develop
 git push
 ```
 
-Deploy to Pantheon `dev`.
+* Deploy to Pantheon `dev`.
 
-Push up to Pantheon `test`, and do a trial deploy for your new features.
+* Push up to Pantheon `test`, and do a trial deploy for your new features.
 
-Do one last quick integration test/smoke test - the purpose is to ensure the deploy will go smoothly and not break anything.
+* Do one last quick integration test/smoke test - the purpose is to ensure the real deploy will go smoothly and not break the live site.
 
-Push up to Pantheon `live`, and do the real deploy.
+* Push up to Pantheon `live`, and do the real deploy.
 
-"Unfreeze" live config - config can be freely changed again.
+* "Unfreeze" live config - config can be freely changed again.
 
 
-## Hotfix Development Workflow
+## Hotfix Development
+
+Write code for immediate release. Push it to a new multidev for review, or directly to the `master` environment.
 
 ```sh
 git checkout master
@@ -75,25 +81,27 @@ git pull
 git checkout -b my-hotfix
 ```
 
-Commit work.
+* Write code, and make commits.
 
 ```sh
 git push -u origin my-hotfix
 ```
 
-Optionally deploy to Pantheon to new multidev named `my-hotfix`, cloned from Pantheon `live`.
+* (Optional) Deploy to Pantheon to new multidev named `my-hotfix`, cloned from Pantheon `live`.
 
-Open a GitHub pull request.
+* Open a GitHub pull request.
 
 
-## Hotfix Release Workflow
+## Hotfix Release
+
+Deploy an urgent code change live, then integrate it into the `develop` environment.
 
 ```sh
 git checkout master
 git pull
 ```
 
-Do [Update Live Config Workflow](#update-live-config-workflow) (Only required if config has changed in `my-hotfix`)
+* Do [Update Live Config Workflow](#update-live-config) (Required if config has changed in `my-hotfix`, otherwise optional!)
 
 ```sh
 git merge origin/my-hotfix
@@ -106,16 +114,18 @@ git push
 ```
 
 
-## Update Live Config Workflow
+## Update Live Config
+
+Export a fresh copy of live config (or features) into the `master` environment, then integrate it into the `develop` environment.
 
 ```sh
 git checkout master
 git pull 
 ```
 
-Download live config (or features), and copy into your codebase.
+* Download live config (or features), and copy into your codebase.
 
-Commit config changes.
+* Commit config changes.
 
 ```sh
 git push 
@@ -123,5 +133,17 @@ git push
 git checkout develop
 git pull 
 git merge origin/master
+git push 
+```
+
+
+## Update Feature Branch
+
+Bring a feature up to date with the latest from the `develop` environment.
+
+```sh
+git checkout my-feature
+git pull 
+git merge origin/develop
 git push 
 ```
