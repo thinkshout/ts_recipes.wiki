@@ -52,7 +52,7 @@ git pull
 
 * "Freeze" live config - no more config changes until after this release is live!
 
-* Do [Update Live Config Workflow](#update-live-config), then come back here.
+* Do [Update Live Config Workflow](#update-live-config) before you merge any code, then come back here.
 
 ```sh
 git checkout master
@@ -101,7 +101,7 @@ git checkout master
 git pull
 ```
 
-* Do [Update Live Config Workflow](#update-live-config) (Required if config has changed in `my-hotfix`, otherwise optional!)
+* Do [Update Live Config Workflow](#update-live-config) before you merge any code. (Required if config has changed in `my-hotfix`, otherwise optional!)
 
 ```sh
 git merge origin/my-hotfix
@@ -116,7 +116,7 @@ git push
 
 ## Update Live Config
 
-Export a fresh copy of live config (or features) into the `master` environment, then integrate it into the `develop` environment.
+Export a fresh copy of live config (or features) into the `master` environment, then integrate it into the `develop` environment. You can run this process any time (on an "as needed" basis), as long as the `master` branch does not have any releases queued up for live deployment!
 
 ```sh
 git checkout master
