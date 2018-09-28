@@ -52,7 +52,7 @@ git pull
 
 * "Freeze" live config - no more config changes until after this release is live!
 
-* Do [Update Live Config Workflow](#update-live-config) before you merge any code, then come back here.
+* Do the [Update Live Config](#update-live-config) workflow before you merge any code, then come back here.
 
 ```sh
 git checkout master
@@ -94,14 +94,14 @@ git push -u origin my-hotfix
 
 ## Hotfix Release
 
-Deploy an urgent code change live, then integrate it into the `develop` environment.
+Deploy an urgent code change live, then integrate it back into the `develop` environment.
 
 ```sh
 git checkout master
 git pull
 ```
 
-* Do [Update Live Config Workflow](#update-live-config) before you merge any code. (Required if config has changed in `my-hotfix`, otherwise optional!)
+* Do the [Update Live Config](#update-live-config) workflow before you merge any code. (Required if config has changed in `my-hotfix`, otherwise optional!)
 
 ```sh
 git merge origin/my-hotfix
@@ -116,7 +116,9 @@ git push
 
 ## Update Live Config
 
-Export a fresh copy of live config (or features) into the `master` environment, then integrate it into the `develop` environment. You can run this process any time (on an "as needed" basis), as long as the `master` branch does not have any releases queued up for live deployment!
+Export a fresh copy of live config (or features) into the `master` environment, then integrate it back into the `develop` environment.
+
+The Update Live Config workflow is essentially the "Hotfix" workflow, where the only code changes made are to bring config files on `master` up to date with live. You can run this process any time (on an "as needed" basis), as long as the `master` branch does not have any other releases queued up for live deployment!
 
 ```sh
 git checkout master
