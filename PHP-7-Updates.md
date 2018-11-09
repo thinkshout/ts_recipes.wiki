@@ -1,7 +1,6 @@
 [Mark modules that are not working with PHP 7.2 here](https://docs.google.com/spreadsheets/d/13QIGHoWVbMZ-63qNioupHrZwRMyTy2Z_66ecgRdzSsw/edit#gid=594166102)
 
-## Note: Drupal 7 PHP 7.2 compatibility will be in 7.61 (unless a security release happens first). Release date is unknown ([release targets](https://www.drupal.org/project/issues/search?issue_tags=Drupal%207.61%20target)).
-We'll update all contrib to be ready for 7.2 as much as we can so that when 7.61 comes out the update to 7.2 will be easier.
+## Note: Drupal 7 PHP 7.2 compatibility will be in 7.61. Release date was [Nov 8](https://github.com/pantheon-systems/drops-7/commit/76b0d59d9bcceeaa133ad73efc8cf1f3b125d36f).
 
 Two modules that have PHP7 related issues that did not appear in our code compatibility tests
 * https://www.drupal.org/project/search_api_solr/issues/2828473
