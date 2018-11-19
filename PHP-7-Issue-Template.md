@@ -1,5 +1,5 @@
 ## Overview
-- [ ] Branch from develop/master `php7` is good. Create corresponding multidev.
+- [ ] Branch from develop/master. `php7` is good. Create corresponding multidev.
 - [ ] Install latest version of the site locally with PHP 5.6 
 - [ ] Run cron, clear logs, review site. Check for errors and warnings and note in task.
 - [ ] Update core to Pantheon 7.61 (PHP 7.2 compat release)[https://github.com/pantheon-systems/drops-7] via `drupal-org-core.make`.
