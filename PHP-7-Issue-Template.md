@@ -32,7 +32,7 @@
 - [ ] Refresh test using live db and files. 
 - [ ] Deploy dev code to test. Do *NOT* check the 'Run update.php?' flag.
 - [ ] Log into test with `drush uli`.
-- [ ] Run `drush @test-MYSITE.pantheonsite.io updb` to apply updates on test.
+- [ ] Run `drush @test-MYSITE.pantheonsite.io updb --strict=0` to apply updates on test.
 - [ ] Go to reports and run cron, clear logs, and then ensure that everything looks correct.
 - [ ] Turn over to client for content/site inspection.
 
@@ -41,6 +41,6 @@
 - [ ] Run backups on live at the beginning of the no-updates window. 
 - [ ] Refresh test db from live and run `drush @test-MYSITE.pantheonsite.io updb` to apply updates.
 - [ ] Deploy to live. Do *NOT* check the 'Run update.php?' flag.
-- [ ] Run `drush @live-MYSITE.pantheonsite.io updb` to apply updates.
+- [ ] Run `drush @live-MYSITE.pantheonsite.io updb --strict=0` to apply updates.
 - [ ] Go to reports and run cron, clear logs, and then ensure that everything looks correct.
 - [ ] Restore cache settings. 
