@@ -22,7 +22,7 @@ These are strange issues so I'm not surprised they are not showing up in our tes
 * `php7cc ~/Sites/givingforum --extensions="php,module,inc,install,test" --relative-paths --level=error`
   * add `xdebug.max_nesting_level = 1000` to /usr/local/etc/php/7.2/conf.d/php-ts.ini and do a `brew services restart php72`
 #### [php7mar](https://github.com/Alexia/php7mar)
-* `git clone git@github.com:Alexia/php7mar.git  ~/Projects`
+* `git clone git@github.com:Alexia/php7mar.git  ~/Projects/php7mar`
 * `cd ~/Projects/php7mar`
 * `php mar.php -f="~/Sites/givingforum" -x="php,module,inc,install,test" -t="critical"`
   * Ignore the `each() function is deprecated` error.
