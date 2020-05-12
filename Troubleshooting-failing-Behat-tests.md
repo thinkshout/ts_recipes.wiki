@@ -6,3 +6,17 @@ Options:
 * You can run a single behat feature by setting the `default: suites: default: paths:` in `behat/behat.yml` to a specific feature file, like `- %paths.base%/features/authentication.feature`
 * You can also run a set of behat tests by passing in a tag: `robo test --tags=my_test`. These tags are located at the top of a test and preceeded by an @ symbol: `@my_test`.
 * Set breakpoints in features/bootstrap/FeatureContext.php
+
+If tests are failing only on circle.
+* First make sure you're trying the same tests in the same way on your local: Set your RoboFile.php `databaseSourceofTruth` to FALSE:
+
+```
+class RoboFile extends \ThinkShout\RoboDrupal\Tasks
+{
+...
+  protected function databaseSourceOfTruth() {
+    return FALSE;
+  }
+}
+```
+Sometimes tests pass on your local because you're using a database that adds content that a Behat test is looking for.
