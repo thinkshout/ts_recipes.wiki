@@ -8,7 +8,7 @@
 * Set breakpoints in features/bootstrap/FeatureContext.php
 
 ## Local trouble where the error mentions "curl"
-* "curl error 7: Connection refused": Try `brew uninstall --ignore-dependencies curl-openssl`
+* "cURL error 6: Could not resolve" or "curl error 7: Connection refused": Try `brew uninstall --ignore-dependencies curl-openssl`
 * "cURL error 60: SSL certificate problem: unable to get local issuer certificate": edit behat.local.yml to use an http rather than an https URL
 
 ## If tests are failing only on circle.
