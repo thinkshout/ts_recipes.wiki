@@ -7,6 +7,10 @@
 * You can also run a set of behat tests by passing in a tag: `robo test --tags=my_test`. These tags are located at the top of a test and preceeded by an @ symbol: `@my_test`.
 * Set breakpoints in features/bootstrap/FeatureContext.php
 
+## Local trouble where the error mentions "curl"
+* "curl error 7: Connection refused": Try `brew uninstall --ignore-dependencies curl-openssl`
+* "cURL error 60: SSL certificate problem: unable to get local issuer certificate": edit behat.local.yml to use an http rather than an https URL
+
 ## If tests are failing only on circle.
 * First make sure you're trying the same tests in the same way on your local: Set your RoboFile.php `databaseSourceofTruth` to FALSE:
 
